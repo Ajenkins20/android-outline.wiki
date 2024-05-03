@@ -8,5 +8,7 @@ Front/Back end support: The front end of my Login App has a user interface where
 
 Functionality: The main reason for the functionality of my Login App will involve the purpose of allowing users to securely authenticate and access their accounts. For instance, my app enables users to log into their accounts using their username/email and password.
 
-Design(wireframes):
+Design(wireframes): The design wireframe from my login app is that users would need to create an account using their username/email and password and then click on create an account/sign in.
+
+![Screenshot of LOGINAPP](https://github.com/Ajenkins20/android-outline/assets/163619876/537ffb71-4d10-47a3-a1aa-051c95b83708)
 
